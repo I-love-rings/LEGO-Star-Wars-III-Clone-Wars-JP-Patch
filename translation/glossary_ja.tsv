@@ -1,0 +1,159 @@
+# 手動用語集（英語<TAB>日本語）。最優先で使われます。
+# 大文字小文字を区別し、単語単位で一致したものを翻訳前に保護 → 翻訳後にこの訳語へ置き換えます。
+# 長い語が優先されます（例: "Super Battle Droid" は "Battle Droid" より先に一致）。
+# --- 作品・勢力
+The Clone Wars	クローン・ウォーズ
+Clone Wars	クローン戦争
+Star Wars	スター・ウォーズ
+Galactic Republic	銀河共和国
+Republic	共和国
+Separatists	分離主義勢力
+Separatist	分離主義勢力
+Jedi Council	ジェダイ評議会
+Jedi Temple	ジェダイ聖堂
+Jedi Master	ジェダイ・マスター
+Jedi Knight	ジェダイの騎士
+Jedi	ジェダイ
+Sith	シス
+Padawan	パダワン
+Youngling	イニシエイト
+Clone Trooper	クローン・トルーパー
+Clone Troopers	クローン・トルーパー
+Clones	クローン
+Clone	クローン
+Bounty Hunter	賞金稼ぎ
+Bounty Hunters	賞金稼ぎ
+# --- 主要キャラクター
+Anakin Skywalker	アナキン・スカイウォーカー
+Anakin	アナキン
+Obi-Wan Kenobi	オビ＝ワン・ケノービ
+Obi-Wan	オビ＝ワン
+Ahsoka Tano	アソーカ・タノ
+Ahsoka	アソーカ
+Yoda	ヨーダ
+Mace Windu	メイス・ウィンドゥ
+Kit Fisto	キット・フィストー
+Plo Koon	プロ・クーン
+Ki-Adi-Mundi	キ＝アディ＝ムンディ
+Luminara Unduli	ルミナーラ・アンドゥリ
+Barriss Offee	バリス・オフィー
+Aayla Secura	アイラ・セキュラ
+Shaak Ti	シャク・ティ
+Quinlan Vos	クインラン・ヴォス
+Padmé Amidala	パドメ・アミダラ
+Padme Amidala	パドメ・アミダラ
+Padmé	パドメ
+Padme	パドメ
+Captain Rex	キャプテン・レックス
+Commander Cody	コマンダー・コーディ
+Rex	レックス
+Cody	コーディ
+Admiral Yularen	ユラーレン提督
+Chancellor Palpatine	パルパティーン最高議長
+Palpatine	パルパティーン
+Count Dooku	ドゥークー伯爵
+Dooku	ドゥークー
+General Grievous	グリーヴァス将軍
+Grievous	グリーヴァス
+Asajj Ventress	アサージ・ヴェントレス
+Ventress	ヴェントレス
+Cad Bane	キャド・ベイン
+Hondo Ohnaka	ホンドー・オナカ
+Nute Gunray	ヌート・ガンレイ
+Jabba the Hutt	ジャバ・ザ・ハット
+Jabba	ジャバ
+Rotta	ロッタ
+Ziro the Hutt	ジロ・ザ・ハット
+Aurra Sing	オーラ・シング
+Bossk	ボスク
+Boba Fett	ボバ・フェット
+Mon Mothma	モン・モスマ
+Bail Organa	ベイル・オーガナ
+Jar Jar Binks	ジャー・ジャー・ビンクス
+Darth Sidious	ダース・シディアス
+Darth Maul	ダース・モール
+Darth Vader	ダース・ベイダー
+Savage Opress	サヴァージ・オプレス
+Mother Talzin	マザー・タルジン
+Wat Tambor	ワット・タンバー
+Poggle the Lesser	ポグル・ザ・レッサー
+Zillo Beast	ジロ・ビースト
+R2-D2	R2-D2
+C-3PO	C-3PO
+# --- ドロイド・兵器・乗り物
+Super Battle Droid	スーパー・バトル・ドロイド
+Battle Droid	バトル・ドロイド
+Battle Droids	バトル・ドロイド
+Commando Droid	コマンドー・ドロイド
+Droideka	ドロイデカ
+Destroyer Droid	デストロイヤー・ドロイド
+Buzz Droid	バズ・ドロイド
+Vulture Droid	ヴァルチャー・ドロイド
+Spider Droid	スパイダー・ドロイド
+Droid	ドロイド
+Droids	ドロイド
+Lightsaber	ライトセーバー
+Lightsabers	ライトセーバー
+Blaster	ブラスター
+The Force	フォース
+Force	フォース
+Star Destroyer	スター・デストロイヤー
+Gunship	ガンシップ
+Starfighter	スターファイター
+AT-TE	AT-TE
+Tatooine	タトゥイーン
+Coruscant	コルサント
+Naboo	ナブー
+Geonosis	ジオノーシス
+Kamino	カミーノ
+Christophsis	クリストフシス
+Ryloth	ライロス
+Teth	テス
+Rugosa	ルゴサ
+Malastare	マラステア
+Maridun	マリダン
+Saleucami	サルーカマイ
+Felucia	フェルーシア
+Mustafar	ムスタファー
+Dathomir	ダソミア
+Umbara	アンバラ
+# --- LEGO ゲーム用語
+Studs	スタッド
+Stud	スタッド
+Minikits	ミニキット
+Minikit	ミニキット
+Gold Bricks	ゴールドブロック
+Gold Brick	ゴールドブロック
+Red Bricks	レッドブロック
+Red Brick	レッドブロック
+Power Brick	パワーブロック
+True Jedi	真のジェダイ
+Free Play	フリープレイ
+Story Mode	ストーリーモード
+Bonus	ボーナス
+Hub	ハブ
+# --- 種族・艦名など（2026-12-07 追加）
+Geonosians	ジオノーシアン
+Geonosian	ジオノーシアン
+Neimoidian	ニモーディアン
+Gungans	グンガン
+Gungan	グンガン
+Twi'lek	トワイレック
+Wookiee	ウーキー
+Hutt	ハット
+Trandoshan	トランドーシャン
+Rodian	ローディアン
+Malevolence	マレヴォランス
+Slave I	スレーヴI
+Commander Ponds	コマンダー・ポンズ
+Commander Jet	コマンダー・ジェット
+Commander Gree	コマンダー・グリー
+Commander Bly	コマンダー・ブライ
+Commander Fil	コマンダー・フィル
+Commander Wolffe	コマンダー・ウルフ
+Captain Argyus	キャプテン・アーギュス
+# --- 一般語（誤訳しやすいもの）
+characters	キャラクター
+character	キャラクター
+Characters	キャラクター
+Character	キャラクター

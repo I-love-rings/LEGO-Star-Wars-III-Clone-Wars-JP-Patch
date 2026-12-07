@@ -1,0 +1,10 @@
+# 英語原文を含む作業ファイル（配布しない）
+work/
+# ビルド成果物
+配布用/
+__pycache__/
+*.pyc
+*.tmp
+# ゲームの英語テキストを含む生成物（ollama_translate.py で再生成できる）
+translation/auto_glossary_ja.tsv
+translation/consistency_report.txt
