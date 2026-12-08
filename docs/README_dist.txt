@@ -1,7 +1,7 @@
 LEGO Star Wars III - The Clone Wars 日本語化パッチ（非公式）
 ==============================================================
 
-PC 版「LEGO® Star Wars™ III - The Clone Wars™」のメニューやヒントなどを日本語で表示する
+PC 版「LEGO® Star Wars™ III - The Clone Wars™」（GOG 版）のメニューやヒントなどを日本語で表示する
 非公式パッチです。GOG 版で動作を確認しています（Steam 版は未確認）。
 
 ■ 使い方
